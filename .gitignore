@@ -1,0 +1,29 @@
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data volumes (when running locally)
+mongodb_data/
+redis_data/
+neo4j_data/
+
+# Backend
+backend/__pycache__/
+backend/venv/
+backend/uploads/
+backend/faiss_index/
+backend/.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
